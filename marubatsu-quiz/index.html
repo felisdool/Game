@@ -1325,7 +1325,8 @@ background-image:url("./assets/image-10.jpg");background-size:cover;background-p
 .analytics-note {position:absolute;z-index:5;bottom:0;left:0;right:0;text-align:center;font:12px/1.2 system-ui,sans-serif;color:#372817;pointer-events:none}
 .analytics-note details {display:inline-block;max-width:calc(100% - 12px);pointer-events:auto;background:#faf1de;border-radius:6px 6px 0 0}
 .analytics-note details[open] {max-width:min(420px,calc(100% - 16px));padding:12px 16px;box-sizing:border-box;box-shadow:0 2px 14px #0006;font-size:.92rem}
-.analytics-note summary {cursor:pointer;padding:2px 8px;line-height:1.1}
+.analytics-note summary {cursor:pointer;padding:2px 8px;line-height:1.1;list-style:none;text-decoration:underline;text-underline-offset:2px}
+.analytics-note summary::-webkit-details-marker {display:none}
 .analytics-note p {margin:.6em 0}
 .analytics-note label {display:inline-flex;align-items:center;min-height:36px}
 </style>
@@ -1348,8 +1349,8 @@ background-image:url("./assets/image-10.jpg");background-size:cover;background-p
     </div>
     <button id="titleStartBtn" class="title-start" type="button">クイズに挑戦！ ▶</button>
 <div class="analytics-note"><details>
-  <summary>アクセス解析の設定</summary>
-  <p>許可すると、閲覧・クイズ開始・完了・再挑戦を Google Analytics に送ります。回答や点数は送りません。許可しなくても遊べます。</p>
+  <summary>プライバシー</summary>
+  <p>クイズはログイン不要で、どなたでも遊べます。アクセス解析を許可した場合、このサイトは Cookie などを使う Google Analytics で、ページ閲覧・クイズ開始・完了・再挑戦を集計します。回答や点数は送りません。許可はいつでもここで変更できます。</p>
   <p><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Googleによる情報の使用</a></p>
   <label><input id="quizAnalytics" type="checkbox"> アクセス解析を許可する</label>
 </details></div>
